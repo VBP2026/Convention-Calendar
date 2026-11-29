@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:12:41.428Z",
+  "updatedAt": "2026-11-29T03:46:14.396Z",
   "events": [
     {
       "title": "2026 SAN DIEGO INTERNATIONAL CONVENTION",
@@ -1487,6 +1487,17 @@
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
+      "title": "AAU Easter Classic B",
+      "city": "Orlando",
+      "venue": "Orange County Convention Center",
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-30",
+      "category": "Event",
+      "attendance": null,
+      "sourceKey": "orlando",
+      "sourceUrl": "https://events.occc.net/event/aau-easter-classic-b/984/"
+    },
+    {
       "title": "SOCIETY FOR VASCULAR SURGERY 2027 ANNUAL MEETING",
       "city": "San Diego",
       "venue": "San Diego Convention Center",
@@ -1682,7 +1693,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-11-28T16:11:45.931Z",
+      "lastSuccess": "2026-11-29T03:45:27.208Z",
       "error": null
     },
     {
@@ -1690,10 +1701,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-11-28T16:12:13.548Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1702,7 +1713,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-11-28T16:12:16.263Z",
+      "lastSuccess": "2026-11-29T03:45:52.686Z",
       "error": null
     },
     {
@@ -1722,7 +1733,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-11-28T16:12:28.690Z",
+      "lastSuccess": "2026-11-29T03:46:07.781Z",
       "error": null
     },
     {
@@ -1732,7 +1743,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-11-28T16:12:34.335Z",
+      "lastSuccess": "2026-11-29T03:46:13.505Z",
       "error": null
     },
     {
@@ -1742,7 +1753,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-11-28T16:12:35.187Z",
+      "lastSuccess": "2026-11-29T03:46:13.967Z",
       "error": null
     },
     {
@@ -1750,10 +1761,10 @@
       "city": "New York",
       "venue": "Jacob K. Javits Convention Center",
       "url": "https://javitscenter.com/calendar/",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-11-28T16:12:41.318Z",
-      "error": null
+      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
     }
   ]
 }
