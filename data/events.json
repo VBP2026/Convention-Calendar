@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:54:06.915Z",
+  "updatedAt": "2026-12-02T13:07:16.183Z",
   "events": [
     {
       "title": "RSNA 2026 Annual Meeting",
@@ -11,17 +11,6 @@
       "attendance": null,
       "sourceKey": "chicago",
       "sourceUrl": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/"
-    },
-    {
-      "title": "THE NEW YORK VENTURE SUMMIT",
-      "city": "New York",
-      "venue": "Jacob K. Javits Convention Center",
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-01",
-      "category": "Javits Center Event",
-      "attendance": null,
-      "sourceKey": "nyc",
-      "sourceUrl": "https://javitscenter.com/calendar/"
     },
     {
       "title": "Amazon Web Services - re:Invent 2026",
@@ -55,17 +44,6 @@
       "attendance": 4579,
       "sourceKey": "vegas",
       "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
-    },
-    {
-      "title": "X-STEM WORKSHOPS SAN DIEGO 2026",
-      "city": "San Diego",
-      "venue": "San Diego Convention Center",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "category": "Meeting/Seminar",
-      "attendance": 800,
-      "sourceKey": "sandiego",
-      "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
       "title": "MJBizCon 2026",
@@ -297,6 +275,17 @@
       "attendance": null,
       "sourceKey": "orlando",
       "sourceUrl": "https://events.occc.net/event/holiday-matsuri-2026/919/"
+    },
+    {
+      "title": "Operation Care International Christmas Gift 2026",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "category": "Special Event",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "NBA G League Fall To",
@@ -913,17 +902,6 @@
       "attendance": 1000,
       "sourceKey": "sandiego",
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
-    },
-    {
-      "title": "Spring Dallas Bridal Show™ 2027",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2027-02-21",
-      "endDate": "2027-02-21",
-      "category": "Consumer Show",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "Global Alts 2027",
@@ -1803,7 +1781,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-01T11:53:00.699Z",
+      "lastSuccess": "2026-12-02T13:06:29.456Z",
       "error": null
     },
     {
@@ -1811,10 +1789,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-01T11:53:37.727Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1823,7 +1801,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-01T11:53:45.176Z",
+      "lastSuccess": "2026-12-02T13:06:53.114Z",
       "error": null
     },
     {
@@ -1843,7 +1821,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-01T11:53:58.788Z",
+      "lastSuccess": "2026-12-02T13:07:09.182Z",
       "error": null
     },
     {
@@ -1853,7 +1831,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-01T11:54:05.119Z",
+      "lastSuccess": "2026-12-02T13:07:14.920Z",
       "error": null
     },
     {
@@ -1863,7 +1841,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-01T11:54:05.515Z",
+      "lastSuccess": "2026-12-02T13:07:15.664Z",
       "error": null
     },
     {
