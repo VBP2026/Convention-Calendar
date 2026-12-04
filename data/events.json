@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:33:45.059Z",
+  "updatedAt": "2026-12-04T22:32:36.995Z",
   "events": [
     {
       "title": "Amazon Web Services - re:Invent 2026",
@@ -2144,7 +2144,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-04T11:32:56.636Z",
+      "lastSuccess": "2026-12-04T22:31:13.913Z",
       "error": null
     },
     {
@@ -2152,10 +2152,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-04T11:33:21.299Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -2164,7 +2164,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-04T11:33:24.025Z",
+      "lastSuccess": "2026-12-04T22:32:06.057Z",
       "error": null
     },
     {
@@ -2184,7 +2184,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-04T11:33:36.904Z",
+      "lastSuccess": "2026-12-04T22:32:31.584Z",
       "error": null
     },
     {
@@ -2192,10 +2192,10 @@
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-04T11:33:43.558Z",
-      "error": null
+      "error": "Rendered page contained no parsable upcoming events"
     },
     {
       "key": "chicago",
@@ -2204,7 +2204,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-04T11:33:44.447Z",
+      "lastSuccess": "2026-12-04T22:32:36.423Z",
       "error": null
     },
     {
