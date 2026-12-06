@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:24:26.614Z",
+  "updatedAt": "2026-12-06T03:58:52.527Z",
   "events": [
     {
       "title": "Identity & Access Management Summit 2026",
@@ -46,17 +46,6 @@
       "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
     },
     {
-      "title": "CSBA 2026 ANNUAL EDUCATION CONFERENCE & TRADE SHOW",
-      "city": "San Diego",
-      "venue": "San Diego Convention Center",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-05",
-      "category": "Convention with Trade Show",
-      "attendance": 4500,
-      "sourceKey": "sandiego",
-      "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
-    },
-    {
       "title": "Pokemon Las Vegas Regional Championships 2027",
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
@@ -77,17 +66,6 @@
       "attendance": null,
       "sourceKey": "dallas",
       "sourceUrl": "https://www.dallasconventioncenter.com/events"
-    },
-    {
-      "title": "Learn More →",
-      "city": "New York",
-      "venue": "Jacob K. Javits Convention Center",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "category": "Javits Center Event",
-      "attendance": null,
-      "sourceKey": "nyc",
-      "sourceUrl": "https://javitscenter.com/calendar/"
     },
     {
       "title": "Live Design International - LDI Show 2026",
@@ -2144,7 +2122,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-05T16:23:31.599Z",
+      "lastSuccess": "2026-12-06T03:57:56.170Z",
       "error": null
     },
     {
@@ -2164,7 +2142,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-05T16:24:01.500Z",
+      "lastSuccess": "2026-12-06T03:58:22.549Z",
       "error": null
     },
     {
@@ -2184,7 +2162,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-05T16:24:15.468Z",
+      "lastSuccess": "2026-12-06T03:58:40.789Z",
       "error": null
     },
     {
@@ -2204,7 +2182,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-05T16:24:21.408Z",
+      "lastSuccess": "2026-12-06T03:58:47.249Z",
       "error": null
     },
     {
@@ -2214,7 +2192,7 @@
       "url": "https://javitscenter.com/calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-05T16:24:26.599Z",
+      "lastSuccess": "2026-12-06T03:58:52.511Z",
       "error": null
     }
   ]
