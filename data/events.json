@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:19:21.462Z",
+  "updatedAt": "2026-12-09T22:29:45.570Z",
   "events": [
     {
       "title": "Identity & Access Management Summit 2026",
@@ -1663,6 +1663,17 @@
       "sourceUrl": "https://events.occc.net/event/premiere-orlando-2027/986/"
     },
     {
+      "title": "A Gift for Teaching - The Great Big Backpack Build 2027",
+      "city": "Orlando",
+      "venue": "Orange County Convention Center",
+      "startDate": "2027-06-08",
+      "endDate": "2027-06-08",
+      "category": "Event",
+      "attendance": null,
+      "sourceKey": "orlando",
+      "sourceUrl": "https://events.occc.net/event/a-gift-for-teaching-the-great-big-backpack-build-2027/989/"
+    },
+    {
       "title": "AMERICAN WATER WORKS ASSOCIATION ANNUAL CONFERENCE & EXPO",
       "city": "San Diego",
       "venue": "San Diego Convention Center",
@@ -1834,20 +1845,20 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-09T01:18:27.341Z",
-      "error": null
+      "error": "HTTP 422"
     },
     {
       "key": "miami",
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-09T01:18:47.782Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1856,7 +1867,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-09T01:18:52.414Z",
+      "lastSuccess": "2026-12-09T22:29:02.850Z",
       "error": null
     },
     {
@@ -1876,7 +1887,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-09T01:19:07.841Z",
+      "lastSuccess": "2026-12-09T22:29:20.852Z",
       "error": null
     },
     {
@@ -1886,7 +1897,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-09T01:19:13.255Z",
+      "lastSuccess": "2026-12-09T22:29:28.715Z",
       "error": null
     },
     {
@@ -1896,7 +1907,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-09T01:19:14.581Z",
+      "lastSuccess": "2026-12-09T22:29:29.766Z",
       "error": null
     },
     {
@@ -1904,10 +1915,10 @@
       "city": "New York",
       "venue": "Jacob K. Javits Convention Center",
       "url": "https://javitscenter.com/calendar/",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-09T01:19:21.261Z",
-      "error": null
+      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
     }
   ]
 }
