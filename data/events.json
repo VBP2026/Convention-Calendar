@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-11T07:38:47.436Z",
+  "updatedAt": "2026-12-12T07:44:03.101Z",
   "events": [
-    {
-      "title": "Identity & Access Management Summit 2026",
-      "city": "Las Vegas",
-      "venue": "Caesars Palace Flamingo Las Vegas Harrah's Las Vegas",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-11",
-      "category": "Convention / Trade Show",
-      "attendance": 4579,
-      "sourceKey": "vegas",
-      "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
-    },
     {
       "title": "Rocky Mountain Elk Foundation - Hunter & Outdoor Christmas Expo 2026",
       "city": "Las Vegas",
@@ -33,28 +22,6 @@
       "attendance": null,
       "sourceKey": "orlando",
       "sourceUrl": "https://events.occc.net/event/akc-national-championship-presented-by-royal-canin/915/"
-    },
-    {
-      "title": "Colorado River Water Users Association - 2026 Annual Conference",
-      "city": "Las Vegas",
-      "venue": "Caesars Palace",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-11",
-      "category": "Convention / Trade Show",
-      "attendance": 1000,
-      "sourceKey": "vegas",
-      "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
-    },
-    {
-      "title": "CTER Legal Update & Indian Preference Conference",
-      "city": "Las Vegas",
-      "venue": "The Orleans Hotel and Casino",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-11",
-      "category": "Convention / Trade Show",
-      "attendance": 300,
-      "sourceKey": "vegas",
-      "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
     },
     {
       "title": "World IBJFF Jiu Jitsu No-Gi Championships 2026",
@@ -2054,30 +2021,30 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-11T07:37:48.024Z",
-      "error": null
+      "error": "HTTP 401"
     },
     {
       "key": "miami",
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-11T07:38:06.717Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
       "city": "San Diego",
       "venue": "San Diego Convention Center",
       "url": "https://www.visitsandiego.com/calendar?page=1",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-11T07:38:08.889Z",
-      "error": null
+      "error": "HTTP 401"
     },
     {
       "key": "anaheim",
@@ -2087,27 +2054,27 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "Rendered page contained no parsable upcoming events"
+      "error": "HTTP 401; direct=HTTP 403"
     },
     {
       "key": "orlando",
       "city": "Orlando",
       "venue": "Orange County Convention Center",
       "url": "https://events.occc.net/",
-      "ok": true,
-      "mode": "direct",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-11T07:38:25.135Z",
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "key": "vegas",
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-11T07:38:31.350Z",
-      "error": null
+      "error": "HTTP 401; direct=HTTP 403"
     },
     {
       "key": "chicago",
@@ -2116,7 +2083,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-11T07:38:31.804Z",
+      "lastSuccess": "2026-12-12T07:44:02.775Z",
       "error": null
     },
     {
@@ -2127,7 +2094,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-10T11:18:30.151Z",
-      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
+      "error": "HTTP 401; direct=HTTP 403"
     }
   ]
 }
