@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:17:02.417Z",
+  "updatedAt": "2026-12-17T14:24:22.025Z",
   "events": [
     {
       "title": "The Midwest Clinic 2026 International Band & Orchestra Conference",
@@ -1613,10 +1613,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-17T03:16:28.209Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1625,7 +1625,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-17T03:16:33.645Z",
+      "lastSuccess": "2026-12-17T14:24:00.957Z",
       "error": null
     },
     {
@@ -1645,7 +1645,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-17T03:16:50.990Z",
+      "lastSuccess": "2026-12-17T14:24:15.933Z",
       "error": null
     },
     {
@@ -1655,7 +1655,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-17T03:16:56.611Z",
+      "lastSuccess": "2026-12-17T14:24:20.813Z",
       "error": null
     },
     {
@@ -1665,7 +1665,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-17T03:16:56.911Z",
+      "lastSuccess": "2026-12-17T14:24:21.208Z",
       "error": null
     },
     {
