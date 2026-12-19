@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:15:18.817Z",
+  "updatedAt": "2026-12-19T13:16:05.793Z",
   "events": [
     {
       "title": "Holiday Matsuri 2026",
@@ -563,6 +563,17 @@
       "sourceUrl": "https://www.vegasmeansbusiness.com/destination-calendar/"
     },
     {
+      "title": "4th Annual Data Center Construction, Design & Engineering Forum",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-04",
+      "category": "Meeting",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
+    },
+    {
       "title": "Orlando HOA & Condo Show 2027",
       "city": "Orlando",
       "venue": "Orange County Convention Center",
@@ -618,6 +629,17 @@
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
+      "title": "TexasFest 2027",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "category": "Sporting Event",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
+    },
+    {
       "title": "Miami Rum Congress",
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
@@ -671,6 +693,17 @@
       "attendance": 9000,
       "sourceKey": "sandiego",
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
+    },
+    {
+      "title": "American Volleyball Challenge 2027: Qualifier",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-14",
+      "category": "Sporting Event",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "U.S. Dance/Drill Tea",
@@ -739,6 +772,17 @@
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
+      "title": "Spring Dallas Bridal Show™ 2027",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "category": "Consumer Show",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
+    },
+    {
       "title": "Global Alts 2027",
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
@@ -748,6 +792,17 @@
       "attendance": null,
       "sourceKey": "miami",
       "sourceUrl": "https://www.miamibeachconvention.com/events"
+    },
+    {
+      "title": "Dallas RV SuperSale 2027",
+      "city": "Dallas",
+      "venue": "Kay Bailey Hutchison Convention Center Dallas",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-28",
+      "category": "Consumer Show",
+      "attendance": null,
+      "sourceKey": "dallas",
+      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "Exhibition Service and Contractors Association",
@@ -1946,7 +2001,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-19T02:14:16.269Z",
+      "lastSuccess": "2026-12-19T13:15:24.888Z",
       "error": null
     },
     {
@@ -1954,10 +2009,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-19T02:14:47.110Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1966,7 +2021,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-19T02:14:49.922Z",
+      "lastSuccess": "2026-12-19T13:15:46.918Z",
       "error": null
     },
     {
@@ -1986,7 +2041,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-19T02:15:06.290Z",
+      "lastSuccess": "2026-12-19T13:15:59.281Z",
       "error": null
     },
     {
@@ -1996,7 +2051,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-19T02:15:17.958Z",
+      "lastSuccess": "2026-12-19T13:16:04.593Z",
       "error": null
     },
     {
@@ -2006,7 +2061,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-19T02:15:18.316Z",
+      "lastSuccess": "2026-12-19T13:16:05.032Z",
       "error": null
     },
     {
