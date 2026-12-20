@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:22:42.847Z",
+  "updatedAt": "2026-12-20T19:21:44.093Z",
   "events": [
     {
       "title": "Holiday Matsuri 2026",
@@ -552,17 +552,6 @@
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
-      "title": "TexasFest 2027",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2027-02-06",
-      "endDate": "2027-02-07",
-      "category": "Sporting Event",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
-    },
-    {
       "title": "INTERSOLAR & ENERGY STORAGE NORTH AMERICA 2027",
       "city": "San Diego",
       "venue": "San Diego Convention Center",
@@ -594,17 +583,6 @@
       "attendance": 9000,
       "sourceKey": "sandiego",
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
-    },
-    {
-      "title": "American Volleyball Challenge 2027: Qualifier",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2027-02-12",
-      "endDate": "2027-02-14",
-      "category": "Sporting Event",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "U.S. Dance/Drill Tea",
@@ -660,28 +638,6 @@
       "attendance": 1000,
       "sourceKey": "sandiego",
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
-    },
-    {
-      "title": "Spring Dallas Bridal Show™ 2027",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2027-02-21",
-      "endDate": "2027-02-21",
-      "category": "Consumer Show",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
-    },
-    {
-      "title": "Dallas RV SuperSale 2027",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2027-02-25",
-      "endDate": "2027-02-28",
-      "category": "Consumer Show",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "Exhibition Service and Contractors Association",
@@ -1658,20 +1614,20 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-19T19:07:22.393Z",
-      "error": "HTTP 422; direct=HTTP 406"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-20T19:20:53.275Z",
+      "error": null
     },
     {
       "key": "miami",
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-20T13:22:26.584Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1680,7 +1636,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-20T13:22:31.099Z",
+      "lastSuccess": "2026-12-20T19:21:16.522Z",
       "error": null
     },
     {
@@ -1700,7 +1656,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-20T13:22:36.865Z",
+      "lastSuccess": "2026-12-20T19:21:38.370Z",
       "error": null
     },
     {
@@ -1710,7 +1666,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-20T13:22:41.496Z",
+      "lastSuccess": "2026-12-20T19:21:43.362Z",
       "error": null
     },
     {
@@ -1720,7 +1676,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-20T13:22:42.367Z",
+      "lastSuccess": "2026-12-20T19:21:43.591Z",
       "error": null
     },
     {
