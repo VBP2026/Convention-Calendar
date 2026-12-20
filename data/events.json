@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:08:37.484Z",
+  "updatedAt": "2026-12-20T01:57:33.434Z",
   "events": [
     {
       "title": "Holiday Matsuri 2026",
@@ -11,17 +11,6 @@
       "attendance": null,
       "sourceKey": "orlando",
       "sourceUrl": "https://events.occc.net/event/holiday-matsuri-2026/919/"
-    },
-    {
-      "title": "Operation Care International Christmas Gift 2026",
-      "city": "Dallas",
-      "venue": "Kay Bailey Hutchison Convention Center Dallas",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "category": "Special Event",
-      "attendance": null,
-      "sourceKey": "dallas",
-      "sourceUrl": "https://www.dallasconventioncenter.com/events"
     },
     {
       "title": "NBA G League Fall To",
@@ -1999,10 +1988,10 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-19T19:07:22.393Z",
-      "error": null
+      "error": "HTTP 422; direct=HTTP 406"
     },
     {
       "key": "miami",
@@ -2021,7 +2010,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-19T19:08:10.524Z",
+      "lastSuccess": "2026-12-20T01:57:06.552Z",
       "error": null
     },
     {
@@ -2041,7 +2030,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-19T19:08:22.968Z",
+      "lastSuccess": "2026-12-20T01:57:24.619Z",
       "error": null
     },
     {
@@ -2051,7 +2040,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-19T19:08:29.490Z",
+      "lastSuccess": "2026-12-20T01:57:31.914Z",
       "error": null
     },
     {
@@ -2061,7 +2050,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-19T19:08:30.718Z",
+      "lastSuccess": "2026-12-20T01:57:32.910Z",
       "error": null
     },
     {
