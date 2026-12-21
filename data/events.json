@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:09:47.698Z",
+  "updatedAt": "2026-12-21T16:54:39.518Z",
   "events": [
     {
       "title": "NBA G League Fall To",
@@ -1671,7 +1671,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-21T02:09:00.037Z",
+      "lastSuccess": "2026-12-21T16:53:17.241Z",
       "error": null
     },
     {
@@ -1679,10 +1679,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-21T02:09:20.287Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1691,7 +1691,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-21T02:09:23.246Z",
+      "lastSuccess": "2026-12-21T16:54:05.456Z",
       "error": null
     },
     {
@@ -1711,7 +1711,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-21T02:09:39.299Z",
+      "lastSuccess": "2026-12-21T16:54:16.822Z",
       "error": null
     },
     {
@@ -1721,7 +1721,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-21T02:09:45.832Z",
+      "lastSuccess": "2026-12-21T16:54:22.549Z",
       "error": null
     },
     {
@@ -1731,7 +1731,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-21T02:09:46.949Z",
+      "lastSuccess": "2026-12-21T16:54:23.579Z",
       "error": null
     },
     {
