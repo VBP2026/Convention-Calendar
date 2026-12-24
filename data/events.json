@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:53:33.172Z",
+  "updatedAt": "2026-12-24T20:41:33.794Z",
   "events": [
     {
       "title": "MASCON 26 Annual Convention",
@@ -1880,7 +1880,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-24T14:52:21.935Z",
+      "lastSuccess": "2026-12-24T20:40:24.986Z",
       "error": null
     },
     {
@@ -1900,7 +1900,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-24T14:53:06.903Z",
+      "lastSuccess": "2026-12-24T20:41:01.731Z",
       "error": null
     },
     {
@@ -1911,17 +1911,17 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
+      "error": "Rendered page contained no parsable upcoming events"
     },
     {
       "key": "orlando",
       "city": "Orlando",
       "venue": "Orange County Convention Center",
       "url": "https://events.occc.net/",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-24T03:18:27.473Z",
-      "error": "HTTP 403"
+      "ok": true,
+      "mode": "direct",
+      "lastSuccess": "2026-12-24T20:41:17.819Z",
+      "error": null
     },
     {
       "key": "vegas",
@@ -1930,7 +1930,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-24T14:53:23.673Z",
+      "lastSuccess": "2026-12-24T20:41:26.458Z",
       "error": null
     },
     {
@@ -1940,7 +1940,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-24T14:53:24.139Z",
+      "lastSuccess": "2026-12-24T20:41:26.758Z",
       "error": null
     },
     {
