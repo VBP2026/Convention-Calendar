@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:48:30.978Z",
+  "updatedAt": "2026-12-25T20:36:00.351Z",
   "events": [
     {
       "title": "MASCON 26 Annual Convention",
@@ -1988,10 +1988,10 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-25T03:09:45.971Z",
-      "error": "HTTP 401; direct=HTTP 406"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-25T20:34:48.430Z",
+      "error": null
     },
     {
       "key": "miami",
@@ -2008,10 +2008,10 @@
       "city": "San Diego",
       "venue": "San Diego Convention Center",
       "url": "https://www.visitsandiego.com/calendar?page=1",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-25T03:10:30.066Z",
-      "error": "HTTP 401"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-25T20:35:25.447Z",
+      "error": null
     },
     {
       "key": "anaheim",
@@ -2021,7 +2021,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "HTTP 401"
+      "error": "HTTP 503"
     },
     {
       "key": "orlando",
@@ -2030,7 +2030,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-25T14:48:29.279Z",
+      "lastSuccess": "2026-12-25T20:35:42.968Z",
       "error": null
     },
     {
@@ -2041,7 +2041,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-24T20:41:26.458Z",
-      "error": "HTTP 401"
+      "error": "Rendered page contained no parsable upcoming events"
     },
     {
       "key": "chicago",
@@ -2050,7 +2050,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-25T14:48:30.610Z",
+      "lastSuccess": "2026-12-25T20:35:52.079Z",
       "error": null
     },
     {
@@ -2061,7 +2061,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-10T11:18:30.151Z",
-      "error": "HTTP 401; direct=HTTP 403"
+      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
     }
   ]
 }
