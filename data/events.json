@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:36:00.351Z",
+  "updatedAt": "2026-12-26T03:04:32.105Z",
   "events": [
     {
       "title": "MASCON 26 Annual Convention",
@@ -1990,7 +1990,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-25T20:34:48.430Z",
+      "lastSuccess": "2026-12-26T03:03:13.195Z",
       "error": null
     },
     {
@@ -2010,7 +2010,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-25T20:35:25.447Z",
+      "lastSuccess": "2026-12-26T03:03:55.937Z",
       "error": null
     },
     {
@@ -2021,7 +2021,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "HTTP 503"
+      "error": "Rendered page contained no parsable upcoming events"
     },
     {
       "key": "orlando",
@@ -2030,7 +2030,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-25T20:35:42.968Z",
+      "lastSuccess": "2026-12-26T03:04:14.703Z",
       "error": null
     },
     {
@@ -2038,10 +2038,10 @@
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-24T20:41:26.458Z",
-      "error": "Rendered page contained no parsable upcoming events"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-26T03:04:19.380Z",
+      "error": null
     },
     {
       "key": "chicago",
@@ -2050,7 +2050,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-25T20:35:52.079Z",
+      "lastSuccess": "2026-12-26T03:04:20.010Z",
       "error": null
     },
     {
