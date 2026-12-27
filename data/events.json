@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:27:03.238Z",
+  "updatedAt": "2026-12-27T02:36:37.756Z",
   "events": [
     {
       "title": "MASCON 26 Annual Convention",
@@ -1784,6 +1784,17 @@
       "sourceUrl": "https://www.visitsandiego.com/calendar?page=1"
     },
     {
+      "title": "HITEC",
+      "city": "Orlando",
+      "venue": "Orange County Convention Center",
+      "startDate": "2027-06-28",
+      "endDate": "2027-07-01",
+      "category": "Event",
+      "attendance": null,
+      "sourceKey": "orlando",
+      "sourceUrl": "https://events.occc.net/event/hitec/995/"
+    },
+    {
       "title": "ESRI / ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE",
       "city": "San Diego",
       "venue": "San Diego Convention Center",
@@ -1990,7 +2001,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-26T19:25:48.067Z",
+      "lastSuccess": "2026-12-27T02:35:27.483Z",
       "error": null
     },
     {
@@ -2010,7 +2021,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-26T19:26:27.635Z",
+      "lastSuccess": "2026-12-27T02:36:06.819Z",
       "error": null
     },
     {
@@ -2030,7 +2041,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-26T19:26:48.513Z",
+      "lastSuccess": "2026-12-27T02:36:23.654Z",
       "error": null
     },
     {
@@ -2040,7 +2051,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2026-12-26T19:26:53.924Z",
+      "lastSuccess": "2026-12-27T02:36:32.204Z",
       "error": null
     },
     {
@@ -2050,7 +2061,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-26T19:26:54.270Z",
+      "lastSuccess": "2026-12-27T02:36:32.441Z",
       "error": null
     },
     {
