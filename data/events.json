@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:50:05.537Z",
+  "updatedAt": "2026-12-28T02:53:37.393Z",
   "events": [
     {
       "title": "MASCON 26 Annual Convention",
@@ -1999,10 +1999,10 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-27T14:36:31.469Z",
-      "error": "HTTP 401"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-28T02:52:21.168Z",
+      "error": null
     },
     {
       "key": "miami",
@@ -2019,10 +2019,10 @@
       "city": "San Diego",
       "venue": "San Diego Convention Center",
       "url": "https://www.visitsandiego.com/calendar?page=1",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-27T14:37:13.099Z",
-      "error": "HTTP 401"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-28T02:53:08.095Z",
+      "error": null
     },
     {
       "key": "anaheim",
@@ -2032,7 +2032,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "HTTP 401"
+      "error": "Rendered page contained no parsable upcoming events"
     },
     {
       "key": "orlando",
@@ -2041,7 +2041,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-27T19:50:03.377Z",
+      "lastSuccess": "2026-12-28T02:53:24.863Z",
       "error": null
     },
     {
@@ -2049,10 +2049,10 @@
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-27T14:37:29.171Z",
-      "error": "HTTP 401"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2026-12-28T02:53:30.732Z",
+      "error": null
     },
     {
       "key": "chicago",
@@ -2061,7 +2061,7 @@
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-27T19:50:05.124Z",
+      "lastSuccess": "2026-12-28T02:53:31.084Z",
       "error": null
     },
     {
@@ -2072,7 +2072,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-10T11:18:30.151Z",
-      "error": "HTTP 401; direct=HTTP 403"
+      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
     }
   ]
 }
