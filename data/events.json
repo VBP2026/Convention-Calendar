@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-28T17:53:21.876Z",
+  "updatedAt": "2026-12-29T04:39:55.615Z",
   "events": [
-    {
-      "title": "MASCON 26 Annual Convention",
-      "city": "Chicago",
-      "venue": "Chicago convention market",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-28",
-      "category": "Major Chicago Convention",
-      "attendance": null,
-      "sourceKey": "chicago",
-      "sourceUrl": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/"
-    },
     {
       "title": "Consumer Technology Association (CTA) - CES 2027",
       "city": "Las Vegas",
@@ -1999,10 +1988,10 @@
       "city": "Dallas",
       "venue": "Kay Bailey Hutchison Convention Center Dallas",
       "url": "https://www.dallasconventioncenter.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-28T17:52:16.740Z",
-      "error": null
+      "error": "HTTP 401; direct=HTTP 406"
     },
     {
       "key": "miami",
@@ -2019,10 +2008,10 @@
       "city": "San Diego",
       "venue": "San Diego Convention Center",
       "url": "https://www.visitsandiego.com/calendar?page=1",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-28T17:52:54.125Z",
-      "error": null
+      "error": "HTTP 401"
     },
     {
       "key": "anaheim",
@@ -2032,7 +2021,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "Rendered page contained no parsable upcoming events"
+      "error": "HTTP 401"
     },
     {
       "key": "orlando",
@@ -2041,7 +2030,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2026-12-28T17:53:06.717Z",
+      "lastSuccess": "2026-12-29T04:39:53.728Z",
       "error": null
     },
     {
@@ -2049,20 +2038,20 @@
       "city": "Las Vegas",
       "venue": "Las Vegas Convention Center",
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-28T17:53:14.376Z",
-      "error": null
+      "error": "HTTP 401"
     },
     {
       "key": "chicago",
       "city": "Chicago",
       "venue": "Chicago major convention market",
       "url": "https://www.choosechicago.com/meeting-planners/chicago-updates-for-meeting-planners/chicago-convention-calendar/",
-      "ok": true,
-      "mode": "direct",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2026-12-28T17:53:14.621Z",
-      "error": null
+      "error": "HTTP 401"
     },
     {
       "key": "nyc",
@@ -2072,7 +2061,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-10T11:18:30.151Z",
-      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
+      "error": "HTTP 401; direct=HTTP 403"
     }
   ]
 }
