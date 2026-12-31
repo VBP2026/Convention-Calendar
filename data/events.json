@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:26:56.114Z",
+  "updatedAt": "2026-12-31T03:43:14.140Z",
   "events": [
     {
       "title": "Consumer Technology Association (CTA) - CES 2027",
@@ -1837,7 +1837,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-30T15:13:37.256Z",
-      "error": "HTTP 401"
+      "error": "HTTP 401; direct=HTTP 406"
     },
     {
       "key": "miami",
@@ -1867,17 +1867,17 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-10-04T13:13:31.478Z",
-      "error": "HTTP 401; direct=HTTP 403"
+      "error": "HTTP 401"
     },
     {
       "key": "orlando",
       "city": "Orlando",
       "venue": "Orange County Convention Center",
       "url": "https://events.occc.net/",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2026-12-30T15:14:31.809Z",
-      "error": "HTTP 403"
+      "ok": true,
+      "mode": "direct",
+      "lastSuccess": "2026-12-31T03:43:12.391Z",
+      "error": null
     },
     {
       "key": "vegas",
@@ -1887,7 +1887,7 @@
       "ok": false,
       "mode": "fallback",
       "lastSuccess": "2026-12-30T15:14:36.624Z",
-      "error": "HTTP 401; direct=HTTP 403"
+      "error": "HTTP 401"
     },
     {
       "key": "chicago",
