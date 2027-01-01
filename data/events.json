@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:50:56.659Z",
+  "updatedAt": "2027-01-01T15:51:56.034Z",
   "events": [
     {
       "title": "Consumer Technology Association (CTA) - CES 2027",
@@ -112,7 +112,7 @@
       "sourceUrl": "https://events.occc.net/event/central-florida-home/924/"
     },
     {
-      "title": "Dec Jan '27 Feb '27 Mar '27 Apr '27 May '27 Jun '27 Jul '27 Aug '27 Sep '27 Oct '27 Nov '27",
+      "title": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
       "city": "New York",
       "venue": "Jacob K. Javits Convention Center",
       "startDate": "2027-01-10",
@@ -1737,7 +1737,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-01T03:49:30.940Z",
+      "lastSuccess": "2027-01-01T15:50:40.100Z",
       "error": null
     },
     {
@@ -1745,10 +1745,10 @@
       "city": "Miami Beach",
       "venue": "Miami Beach Convention Center",
       "url": "https://www.miamibeachconvention.com/events",
-      "ok": true,
-      "mode": "reader",
+      "ok": false,
+      "mode": "fallback",
       "lastSuccess": "2027-01-01T03:50:09.210Z",
-      "error": null
+      "error": "No parsable upcoming events returned"
     },
     {
       "key": "sandiego",
@@ -1757,7 +1757,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-01T03:50:14.343Z",
+      "lastSuccess": "2027-01-01T15:51:15.658Z",
       "error": null
     },
     {
@@ -1777,7 +1777,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2027-01-01T03:50:30.641Z",
+      "lastSuccess": "2027-01-01T15:51:29.648Z",
       "error": null
     },
     {
@@ -1787,7 +1787,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-01T03:50:35.898Z",
+      "lastSuccess": "2027-01-01T15:51:34.578Z",
       "error": null
     },
     {
@@ -1807,7 +1807,7 @@
       "url": "https://javitscenter.com/calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-01T03:50:56.633Z",
+      "lastSuccess": "2027-01-01T15:51:56.022Z",
       "error": null
     }
   ]
