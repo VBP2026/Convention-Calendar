@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:31:44.366Z",
+  "updatedAt": "2027-01-02T14:32:10.285Z",
   "events": [
     {
       "title": "Consumer Technology Association (CTA) - CES 2027",
@@ -1737,7 +1737,7 @@
       "url": "https://www.dallasconventioncenter.com/events",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-02T03:30:16.277Z",
+      "lastSuccess": "2027-01-02T14:30:50.596Z",
       "error": null
     },
     {
@@ -1757,7 +1757,7 @@
       "url": "https://www.visitsandiego.com/calendar?page=1",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-02T03:30:58.559Z",
+      "lastSuccess": "2027-01-02T14:31:39.566Z",
       "error": null
     },
     {
@@ -1777,7 +1777,7 @@
       "url": "https://events.occc.net/",
       "ok": true,
       "mode": "direct",
-      "lastSuccess": "2027-01-02T03:31:14.290Z",
+      "lastSuccess": "2027-01-02T14:31:54.449Z",
       "error": null
     },
     {
@@ -1787,7 +1787,7 @@
       "url": "https://www.vegasmeansbusiness.com/destination-calendar/",
       "ok": true,
       "mode": "reader",
-      "lastSuccess": "2027-01-02T03:31:20.501Z",
+      "lastSuccess": "2027-01-02T14:31:59.887Z",
       "error": null
     },
     {
@@ -1805,10 +1805,10 @@
       "city": "New York",
       "venue": "Jacob K. Javits Convention Center",
       "url": "https://javitscenter.com/calendar/",
-      "ok": false,
-      "mode": "fallback",
-      "lastSuccess": "2027-01-01T15:51:56.022Z",
-      "error": "Rendered page contained no parsable upcoming events; direct=HTTP 403"
+      "ok": true,
+      "mode": "reader",
+      "lastSuccess": "2027-01-02T14:32:10.272Z",
+      "error": null
     }
   ]
 }
